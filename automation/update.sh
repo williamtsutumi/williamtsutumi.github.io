@@ -1,5 +1,5 @@
 #!/bin/bash
-month="3"
+month="1"
 
 cd personal-activity
 
